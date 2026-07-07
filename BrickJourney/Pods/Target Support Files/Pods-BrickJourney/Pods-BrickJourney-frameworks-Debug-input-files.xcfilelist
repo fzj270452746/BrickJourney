@@ -1,0 +1,3 @@
+${PODS_ROOT}/Target Support Files/Pods-BrickJourney/Pods-BrickJourney-frameworks.sh
+${BUILT_PRODUCTS_DIR}/Adjust/AdjustSdk.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/AdjustSignature/AdjustSigSdk.framework/AdjustSigSdk
